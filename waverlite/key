@@ -1,0 +1,4 @@
+storePassword=waverlite
+keyPassword=waverlite
+keyAlias=upload
+storeFile=./upload-keystore.jks
